@@ -4,9 +4,19 @@ BattMetric 是用于电池与电化学数据分析的桌面软件。本仓库只
 
 ## 下载与版本
 
-最新 macOS Apple Silicon 安装版为 [0.3.7（build 1001，Apple 公证版）](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.7-r20261027-b1001)，包含多样品对比、研图导出、输入模板与 GITT 修复。Windows x64 手动安装版保持 [0.3.7（20261014 修订版）](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.7-r20261014)，不包含本次 Mac 新功能修订。两平台均支持简体中文和 English，请核对各自 Release 的 SHA-256。
+<!-- distribution:releases:start -->
+macOS 0.3.7 build 1001 已通过 Apple Developer ID 签名与公证，包含五类多样品对比、研图导出、输入模板与 GITT 修复；Windows 保持 20261014 修订版。两平台均支持中英文。
 
-macOS 0.3.7 build 1001 提供独立 Ed25519 更新签名，使用当前更新密钥的旧 Mac 版本可通过 Sparkle 检查更新。Windows 频道保持 0.3.6，Windows 20261014 手动包尚无独立更新签名；旧 Windows 0.3.7 用户仍需手动安装对应修订版。旧发行资产与 0.3.6 回退包保留。
+macOS 0.3.7 build 1001 提供独立更新签名，使用当前更新密钥的旧 Mac 版本可通过 Sparkle 检查更新；macOS 0.3.4 及更早版本需手动安装一次。Windows 频道仍为 0.3.6，旧 Windows 0.3.7 用户需手动安装 Windows 修订版。
+
+| 平台 | 版本与构建或修订 | 大小 | SHA-256 | 平台签名与公证 | 自动更新频道 | 下载与发行说明 |
+| --- | --- | --- | --- | --- | --- | --- |
+| macOS Apple Silicon 主推版 | 0.3.7 · build 1001 | 125.6 MB | `fd424141b5f55115e32d4203339df2322a22db0b6b7d3ef0ebf7d9d45b63619c` | 已通过 Apple Developer ID 签名与公证 | 0.3.7（Ed25519） | [下载](https://github.com/battmetric/battmetric-public/releases/download/v0.3.7-r20261027-b1001/BattMetric-0.3.7-macOS-arm64.dmg) · [发行说明](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.7-r20261027-b1001) |
+| Windows x64 主推版 | 0.3.7 · 20261014 修订版 | 84.6 MB | `2c6256436d1377892658be47af2979fb97fd80e632ecbc546e50aea1a51e2c99` | 未提供 Authenticode 签名，系统可能显示未知发布者 | 仅手动下载 | [下载](https://github.com/battmetric/battmetric-public/releases/download/v0.3.7-r20261014/BattMetric-Setup-0.3.7-x64.exe) · [发行说明](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.7-r20261014) |
+| Windows x64 签名频道版 | 0.3.6 | 85.7 MB | `49493357fa9d0a0c17b7a83fb3dc7ecc6d20e2f251f9b9d1fe2c636360a9f1e0` | 未提供 Authenticode 签名，系统可能显示未知发布者 | 0.3.6（Ed25519） | [下载](https://github.com/battmetric/battmetric-public/releases/download/v0.3.6/BattMetric-Setup-0.3.6-x64.exe) · [发行说明与回退包](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.6) |
+
+旧发行资产与 [0.3.6 回退包](https://github.com/battmetric/battmetric-public/releases/tag/v0.3.6)保留。
+<!-- distribution:releases:end -->
 
 macOS 使用 `channels/stable-macos.json`，Windows 使用 `channels/stable-windows.json`；桌面端读取各自平台的 appcast。原 `channels/stable.json` 保留历史版本，下载页优先采用平台频道。签名元数据用于核验公开发行。
 

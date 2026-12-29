@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "repository": "battmetric/battmetric-public",
+  "headline_version": "0.3.7",
+  "update_public_keys": {
+    "active_key_id": "desktop-update-2026-09-30",
+    "keys": {
+      "updates-2026-v1": "p_hcWjnxubs4FyAymf-05ByqUhn99JX1Kyo_IhCGT5Y",
+      "updates-2026-v2": "PWJdoxBfEz_YkHdKUa4k4HpPELCclIK4543e5NQVF_U",
+      "desktop-update-2026-09-30": "qtbJD2lV2PJlBmyTsmYEY9jdkCV2GEvx3G7_Pn34IVk"
+    }
+  },
+  "fallback_release": {
+    "version": "0.3.6",
+    "tag": "v0.3.6"
+  },
+  "legacy_channel": {
+    "path": "channels/stable.json",
+    "checksum_path": "SHA256SUMS.txt",
+    "version": "0.3.1",
+    "tag": "v0.3.1",
+    "key_id": "updates-2026-v2"
+  },
+  "platforms": {
+    "macos": {
+      "platform_id": "macos-arm64",
+      "display_name": "macOS 13+ · Apple Silicon",
+      "channel_path": "channels/stable-macos.json",
+      "appcast_path": "appcasts/macos/stable.xml",
+      "checksum_path": "SHA256SUMS-macos.txt",
+      "featured": {
+        "version": "0.3.7",
+        "build": "1001",
+        "revision": "20261027-b1001",
+        "tag": "v0.3.7-r20261027-b1001",
+        "artifact_name": "BattMetric-0.3.7-macOS-arm64.dmg",
+        "bytes": 125583675,
+        "sha256": "fd424141b5f55115e32d4203339df2322a22db0b6b7d3ef0ebf7d9d45b63619c",
+        "platform_signature": "developer-id",
+        "notarized": true,
+        "signed_update": true,
+        "highlights_zh": "包含五类多样品对比、研图导出、输入模板与 GITT 修复"
+      },
+      "signed_channel": {
+        "version": "0.3.7",
+        "build": "1001",
+        "revision": "20261027-b1001",
+        "tag": "v0.3.7-r20261027-b1001",
+        "artifact_name": "BattMetric-0.3.7-macOS-arm64.dmg",
+        "bytes": 125583675,
+        "sha256": "fd424141b5f55115e32d4203339df2322a22db0b6b7d3ef0ebf7d9d45b63619c",
+        "platform_signature": "developer-id",
+        "notarized": true,
+        "published_at": "2026-10-27T14:14:33Z",
+        "minimum_supported_version": "0.1.0",
+        "mandatory": false,
+        "key_id": "desktop-update-2026-09-30",
+        "informational_below_version": "0.3.5",
+        "manual_migration_through": "0.3.4",
+        "minimum_system_version": "13.0.0",
+        "hardware_requirements": "arm64"
+      }
+    },
+    "windows": {
+      "platform_id": "windows-x64",
+      "display_name": "Windows 10 / 11 · x64",
+      "channel_path": "channels/stable-windows.json",
+      "appcast_path": "appcasts/windows/stable.xml",
+      "checksum_path": "SHA256SUMS-windows.txt",
+      "featured": {
+        "version": "0.3.7",
+        "build": null,
+        "revision": "20261014",
+        "tag": "v0.3.7-r20261014",
+        "artifact_name": "BattMetric-Setup-0.3.7-x64.exe",
+        "bytes": 84575812,
+        "sha256": "2c6256436d1377892658be47af2979fb97fd80e632ecbc546e50aea1a51e2c99",
+        "platform_signature": "unsigned",
+        "notarized": false,
+        "signed_update": false,
+        "highlights_zh": ""
+      },
+      "signed_channel": {
+        "version": "0.3.6",
+        "build": null,
+        "revision": null,
+        "tag": "v0.3.6",
+        "artifact_name": "BattMetric-Setup-0.3.6-x64.exe",
+        "bytes": 85697030,
+        "sha256": "49493357fa9d0a0c17b7a83fb3dc7ecc6d20e2f251f9b9d1fe2c636360a9f1e0",
+        "platform_signature": "unsigned",
+        "notarized": false,
+        "published_at": "2026-10-08T13:33:12.292241Z",
+        "minimum_supported_version": "0.1.0",
+        "mandatory": false,
+        "key_id": "desktop-update-2026-09-30",
+        "informational_below_version": null,
+        "manual_migration_through": null,
+        "minimum_system_version": null,
+        "hardware_requirements": null
+      }
+    }
+  }
+}
